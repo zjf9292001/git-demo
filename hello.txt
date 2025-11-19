@@ -1,0 +1,3 @@
+[user]
+	name = zhoujianfeng
+	email = zhoujianfeng@baicgroup.com.cn
